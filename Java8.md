@@ -1,4 +1,4 @@
-## Instalación de JAVA 8
+## Instalación de Java 8
 
 Descomprima el paquete **jdk-8u181-linux-x64.tar.gz** en la carpeta **/opt** , puede hacerlo de manera gráfica o desde consola con el comando:
 
@@ -16,3 +16,8 @@ Ejecute los siguientes comandos para seleccionar la versión de Java 8 como prin
 `sudo update-alternatives --config java`
 
 ![java](https://github.com/vicmtz/AmbienteDesarrollo/blob/master/Img/Captura%20de%20pantalla%20de%202019-05-19%2020-51-23.png?raw=true)
+
+Al finalizar las instalación debe poder ejecutar los siguientes comando en consola y obtener la versión 8 como respuesta:
+`java -version`  
+`javac -version`  
+ 
