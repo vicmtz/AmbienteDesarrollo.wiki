@@ -11,7 +11,9 @@ sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8/bin/
 sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8/bin/java 1`
 
 Ejecute los siguientes comandos para seleccionar la versión de Java 8 como principal:
-`sudo update-alternatives --config javac`
-`sudo update-alternatives --config java`
 
-En ambas opciones debe seleccionar la versión 8.
+`sudo update-alternatives --config javac
+sudo update-alternatives --config java`
+
+![](https://drive.google.com/file/d/1GJdfArznj_RQb4B8BFlumBgP8wL9pRT1/view?usp=sharing)
+
