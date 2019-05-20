@@ -6,7 +6,8 @@ Descomprima el paquete **jdk-8u181-linux-x64.tar.gz** en la carpeta **/opt** , p
 
 Ejecute los siguientes comandos para instalar la versión 8 de Java:
 
-``sudo mv jdk1.8.0_181/ /usr/lib/jvm/jdk1.8
+``bash 
+sudo mv jdk1.8.0_181/ /usr/lib/jvm/jdk1.8
 sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8/bin/javac 1
 sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8/bin/java 1``
 
