@@ -15,5 +15,4 @@ Ejecute los siguientes comandos para seleccionar la versión de Java 8 como prin
 `sudo update-alternatives --config javac
 sudo update-alternatives --config java`
 
-![](https://drive.google.com/file/d/1GJdfArznj_RQb4B8BFlumBgP8wL9pRT1/view?usp=sharing)
-
+![java](https://github.com/vicmtz/AmbienteDesarrollo/blob/master/Img/Captura%20de%20pantalla%20de%202019-05-19%2020-51-23.png?raw=true)
