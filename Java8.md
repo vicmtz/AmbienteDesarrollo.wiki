@@ -12,7 +12,7 @@ Ejecute los siguientes comandos para instalar la versión 8 de Java:
 
 Ejecute los siguientes comandos para seleccionar la versión de Java 8 como principal:
 
-`sudo update-alternatives --config javac  
-sudo update-alternatives --config java`
+`sudo update-alternatives --config javac`  
+`sudo update-alternatives --config java`
 
 ![java](https://github.com/vicmtz/AmbienteDesarrollo/blob/master/Img/Captura%20de%20pantalla%20de%202019-05-19%2020-51-23.png?raw=true)
